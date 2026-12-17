@@ -14,6 +14,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohammad Kamal Noori",
+    "jobTitle": "Full-stack developer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Kabul", "addressCountry": "AF" },
+    "email": "mailto:mohammadkamal.noori@gmail.com",
+    "telephone": "+93770122818",
+    "image": "assets/img/mohammad-kamal-noori.webp",
+    "sameAs": ["https://github.com/mohammadkamalkhan2004-projects"]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#work">Skip to my work</a>
@@ -32,10 +45,13 @@
 
   <main>
     <section class="hero wrap" aria-labelledby="name">
-      <h1 id="name" class="name">
-        <span class="name-en">Mohammad Kamal Noori</span>
-        <span class="name-fa" lang="fa" dir="rtl">محمد کمال نوری</span>
-      </h1>
+      <div class="hero-top">
+        <h1 id="name" class="name">
+          <span class="name-en">Mohammad Kamal Noori</span>
+          <span class="name-fa" lang="fa" dir="rtl">محمد کمال نوری</span>
+        </h1>
+        <img class="portrait" src="assets/img/mohammad-kamal-noori.webp" srcset="assets/img/mohammad-kamal-noori-sm.webp 300w, assets/img/mohammad-kamal-noori.webp 600w" sizes="(max-width: 720px) 132px, 260px" width="600" height="800" alt="Portrait of Mohammad Kamal Noori">
+      </div>
       <div class="hero-body">
         <p class="lede">Full-stack developer in Kabul. I build complete, working software for businesses and institutions in Afghanistan, from the first design spec to a tested product the client runs themselves.</p>
         <ul class="hero-facts">
@@ -45,7 +61,7 @@
         </ul>
         <div class="hero-actions">
           <a class="btn btn-solid" href="#work">See my work</a>
-          <a class="btn btn-line" href="https://github.com/mohammadkamalkhan2004-projects">GitHub</a>
+          <a class="btn btn-line" href="#contact">Contact me</a>
         </div>
       </div>
     </section>
@@ -184,8 +200,23 @@
     <div class="wrap">
       <h2 id="contact-title">Need software that works in Afghanistan?</h2>
       <p>Tell me what your business needs. I reply with questions, then a clear plan.</p>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label">Email</span>
+          <a href="mailto:mohammadkamal.noori@gmail.com">mohammadkamal.noori@gmail.com</a>
+        </li>
+        <li>
+          <span class="contact-label">Phone</span>
+          <a href="tel:+93770122818" dir="ltr">+93 77 012 2818</a>
+        </li>
+        <li>
+          <span class="contact-label">GitHub</span>
+          <a href="https://github.com/mohammadkamalkhan2004-projects">mohammadkamalkhan2004-projects</a>
+        </li>
+      </ul>
       <div class="contact-links">
-        <a class="btn btn-light" href="https://github.com/mohammadkamalkhan2004-projects">Find me on GitHub</a>
+        <a class="btn btn-light" href="mailto:mohammadkamal.noori@gmail.com?subject=Project%20enquiry">Email me</a>
+        <a class="btn btn-outline-light" href="tel:+93770122818">Call me</a>
       </div>
       <p class="fine">© 2026 Mohammad Kamal Noori, Kabul, Afghanistan</p>
     </div>

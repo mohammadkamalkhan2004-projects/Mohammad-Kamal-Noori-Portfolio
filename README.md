@@ -21,4 +21,11 @@ How I like to work: write a design spec first, then a plan, then build in small 
 | `assets/img/` | Screenshots of the real applications |
 | `docs/about-me-for-claude.md` | My full background, written for Claude |
 
+## Contact
+
+- Email: [mohammadkamal.noori@gmail.com](mailto:mohammadkamal.noori@gmail.com)
+- Phone: +93 77 012 2818
+
+## Running the site
+
 Plain HTML, CSS and JavaScript: no build step. To view it, open `index.html` in a browser, or publish it free with GitHub Pages: **Settings → Pages → Deploy from a branch → main → / (root) → Save**.
