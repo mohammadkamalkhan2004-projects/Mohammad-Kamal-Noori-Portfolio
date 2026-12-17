@@ -25,6 +25,8 @@ How I like to work: write a design spec first, then a plan, then build in small 
 
 - Email: [mohammadkamal.noori@gmail.com](mailto:mohammadkamal.noori@gmail.com)
 - Phone: +93 77 012 2818
+- LinkedIn: [mohammad-kamal-noori](https://www.linkedin.com/in/mohammad-kamal-noori-7b760b410)
+- GitHub: [mohammadkamalkhan2004-projects](https://github.com/mohammadkamalkhan2004-projects)
 
 ## Running the site
 
