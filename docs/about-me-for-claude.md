@@ -1,0 +1,87 @@
+# My projects: background for Claude
+
+## SHORT VERSION (paste into Claude's "personal preferences" / profile box)
+
+I am a full-stack developer who builds complete, working software for real clients in Afghanistan, from design spec to tested, deployable product. I have successfully delivered:
+
+1. **Gharnata Kabul website** (Dec 2026): a trilingual (English, Dari, Pashto with right-to-left) company website with an admin dashboard for Gharnata Construction and Engineering Consulting, the Kabul office of Gharnata Consultant Engineers. Stack: Next.js 16, React 19, TypeScript, Payload CMS 3, PostgreSQL 17, Tailwind CSS 4, next-intl, Zod, Vitest, Playwright, Docker, GitHub Codespaces.
+2. **Wazir Store** (Nov 2026): an offline grocery store management system (sales, receipts, batches with expiry dates, inventory, purchases, expenses, reports, user roles, backups) built twice with shared business logic: a Windows desktop app (Electron, React, TypeScript, SQLite) and a multi-user web app (Node.js, Express, React, SQLite).
+
+How I like to work: write a design spec first, then a plan, then build in small tested commits. Real business rules, no fake buttons or placeholder logic. Security checked on the server. Clear, simple docs for non-technical clients (step-by-step setup, Windows-friendly). Software my clients can run themselves.
+
+---
+
+## FULL VERSION (for a Claude Project's knowledge, or a file Claude can read)
+
+### About me
+- Full-stack developer. I take projects from the first conversation with the client to a finished, documented, tested product.
+- My clients are businesses in Afghanistan. Their staff often have basic computer skills, so I make software simple to use and simple to install, and I write guides in plain language.
+- I work with Claude Code. My usual process: brainstorm, write a design spec (goals, non-goals, anti-goals, approaches considered), write an implementation plan, build in small commits with tests, then write the documentation.
+- GitHub: organization `mohammadkamalkhan2004-projects`.
+
+---
+
+### Project 1: Gharnata Kabul office website
+**Repository:** `mohammadkamalkhan2004-projects/gharnata-kabul-website`
+**Built:** 15–16 December 2026
+**Client:** Gharnata Construction and Engineering Consulting, the Afghanistan (Kabul) office of Gharnata Consultant Engineers (GCE), an engineering firm founded in Doha in 2011 with sister offices abroad.
+
+**Purpose:** win institutional work (ministries, donors/NGOs, private developers) by showing GCE's international standing together with local capability. Secondary goals: recruit engineers and publish news.
+
+**What I built**
+- Public website with Home, About, Services, Projects (with province filters and a project register), Team (with an org chart), Careers (online job applications with CV upload), News, Contact (proposal requests) and Privacy pages.
+- Three languages on every page: English (`/en`, default), Dari (`/fa`) and Pashto (`/ps`). Dari and Pashto are right-to-left. Missing translations fall back to English.
+- Admin dashboard at `/admin` (Payload CMS) where staff edit all content in each language: projects, services, team, jobs, news, offices, page texts and site settings. It also has an inbox for proposal requests, job applications and profile downloads, with statuses and internal notes.
+- Roles: Admin (everything), Editor (website content), HR (jobs and applications; only Admin and HR can open CVs).
+- Lead capture: visitors download the company profile PDF after giving their name, organisation and email.
+- Forms secured with Zod validation, a honeypot, rate limiting by the proxy-recorded visitor address (not a spoofable header), and optional Cloudflare Turnstile. Email notifications by SMTP (Mailpit locally).
+- Seeded with the real company profile content in all three languages.
+- Custom brand look: Islamic geometric (girih) artwork and branded placeholders until photos are uploaded. Colours live in one CSS theme block. Fonts: Archivo and Vazirmatn.
+- SEO metadata, sitemap, robots.txt, security headers, production database migrations, Docker production deployment (`docker-compose.prod.yml`), S3-compatible upload storage for production.
+- One-click GitHub Codespaces setup (PostgreSQL and Mailpit installed directly, no Docker-in-Docker).
+- Tests: Vitest unit tests (validation, formatting, translations, SEO, IP handling), integration tests against PostgreSQL (access rules, localization, CV upload, seed) and Playwright end-to-end tests (navigation, languages, project filters, forms).
+- A Word document checklist for the company director listing the information the website still needs.
+
+**Technology:** Next.js 16 (App Router), React 19, TypeScript, Payload CMS 3, PostgreSQL 17, Tailwind CSS 4, next-intl, Zod, Nodemailer, Vitest, Playwright, pnpm, Docker, GitHub Codespaces.
+
+**Key decision:** I chose Next.js with Payload CMS embedded in the same app over a custom-built admin or a separate API. It gives authentication, roles, per-field translations, uploads and versions out of the box, with the least custom code.
+
+---
+
+### Project 2: Wazir Store (grocery store management system)
+**Repository:** `mohammadkamalkhan2004-projects/wazir`
+**Built:** 23–27 November 2026
+**Client:** Wazir Store, a small grocery shop (about 50 products) run by a shopkeeper with basic computer skills.
+
+**Purpose:** run the whole shop offline: selling, product registration, stock, receipts, purchases, expenses, reports and backups. Simple first, without losing features.
+
+**Two versions with the same business logic, screens and database format** (data moves between them unchanged):
+- **Desktop app (v1.0.1):** Windows `.exe` installer. Electron 33, React 18, TypeScript, better-sqlite3. All logic runs in the main process behind typed IPC, and the role is checked on every call.
+- **Web app (v2.0.0):** Node.js/Express server with the same React screens in the browser, so several users can work at once. Reuses the desktop business code unchanged; only the session layer was rewritten. Installs on Windows with no `npm install`, compiler or internet needed (pre-built server, bundled SQLite engines), and opens from a desktop icon with the server hidden. Also runs in GitHub Codespaces and Docker.
+
+**Features:** sales and receipts (numbered `R-YYYYMMDD-0001`), product registration with barcodes, inventory with batches and expiry dates, purchases and suppliers (paid / unpaid / partial), expenses, reports (revenue, cost of goods, gross profit, refunds, expenses, net profit, money owed to suppliers), low-stock, out-of-stock and expiry alerts, partial returns against the original receipt, Admin and Cashier roles, activity log, scheduled and manual backups with restore. AFN/USD currency. Export to PDF and Excel.
+
+**Business rules I implemented**
+- Each delivery creates its own batch. Sales take stock from the batch that expires first (FEFO) automatically.
+- Each sale is one database transaction; a token prevents saving the same sale twice on a double-click. Stock can never go negative.
+- Money stored as integer cents; quantities allow fractions (e.g. 0.5 kg).
+- Cashiers cannot change prices or see cost and profit. Returns are Admin only and never edit the original sale.
+- The audit log and sales history are protected by database triggers.
+
+**Security:** bcrypt passwords with no default password, login lockout after 5 failed attempts, idle auto-lock. Web version: HttpOnly SameSite=Strict cookies, server-side permission checks, cross-site request blocking, strict Content-Security-Policy, listens on localhost by default with optional HTTPS.
+
+**Backups:** SQLite online backup (sales never interrupted), integrity check on every backup, daily/weekly/monthly schedule, safety backup before any restore.
+
+**Tests and docs:** business and security/backup test suites run against both versions, a desktop-vs-web parity test, browser end-to-end tests, a user guide, an installation and data migration guide, and the database schema.
+
+**Brand:** green `#0a6102`, gold `#fdde1d`, off-white `#faf8f2`.
+
+---
+
+### My skills, shown by these projects
+- Full-stack TypeScript: React, Next.js, Node.js, Express, Electron.
+- Databases: PostgreSQL, SQLite, migrations, transactions, data integrity.
+- Headless CMS (Payload), multilingual and right-to-left websites (Dari, Pashto).
+- Security: authentication, roles and permissions, form spam protection, secure sessions and headers.
+- Testing: Vitest, Playwright, integration and parity tests.
+- Delivery: Windows installers, Docker, GitHub Codespaces, clear docs for non-technical users.
