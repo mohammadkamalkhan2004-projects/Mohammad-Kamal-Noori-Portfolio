@@ -16,7 +16,7 @@ How I like to work: write a design spec first, then a plan, then build in small 
 | File | What it is |
 |---|---|
 | `index.html` | The page |
-| `assets/style.css` | Design: lapis blue and pyrite gold on cool paper, Familjen Grotesk and Vazirmatn fonts |
+| `assets/style.css` | Design: navy blue, electric blue and silver grey; Familjen Grotesk and Vazirmatn fonts |
 | `assets/main.js` | Screenshot tabs (keyboard friendly) |
 | `assets/img/` | Screenshots of the real applications |
 | `docs/about-me-for-claude.md` | My full background, written for Claude |
