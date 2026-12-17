@@ -1,2 +1,24 @@
-# Mohammad-Kamal-Noori-Portfolio
-"I am the developer described in my-projects-for-claude.md. Use that background in every answer: my stack, my clients and my way of working."
+# Mohammad Kamal Noori: portfolio
+
+Full-stack developer in Kabul, Afghanistan. This repository is my portfolio website: a single fast page with my delivered projects, real screenshots, how I work and my skills.
+
+## About me
+
+I am a full-stack developer who builds complete, working software for real clients in Afghanistan, from design spec to tested, deployable product. I have successfully delivered:
+
+1. **Gharnata Kabul website** (Dec 2026): a trilingual (English, Dari, Pashto with right-to-left) company website with an admin dashboard for Gharnata Construction and Engineering Consulting, the Kabul office of Gharnata Consultant Engineers. Stack: Next.js 16, React 19, TypeScript, Payload CMS 3, PostgreSQL 17, Tailwind CSS 4, next-intl, Zod, Vitest, Playwright, Docker, GitHub Codespaces.
+2. **Wazir Store** (Nov 2026): an offline grocery store management system (sales, receipts, batches with expiry dates, inventory, purchases, expenses, reports, user roles, backups) built twice with shared business logic: a Windows desktop app (Electron, React, TypeScript, SQLite) and a multi-user web app (Node.js, Express, React, SQLite).
+
+How I like to work: write a design spec first, then a plan, then build in small tested commits. Real business rules, no fake buttons or placeholder logic. Security checked on the server. Clear, simple docs for non-technical clients (step-by-step setup, Windows-friendly). Software my clients can run themselves.
+
+## The website
+
+| File | What it is |
+|---|---|
+| `index.html` | The page |
+| `assets/style.css` | Design: lapis blue and pyrite gold on cool paper, Familjen Grotesk and Vazirmatn fonts |
+| `assets/main.js` | Screenshot tabs (keyboard friendly) |
+| `assets/img/` | Screenshots of the real applications |
+| `docs/about-me-for-claude.md` | My full background, written for Claude |
+
+Plain HTML, CSS and JavaScript: no build step. To view it, open `index.html` in a browser, or publish it free with GitHub Pages: **Settings → Pages → Deploy from a branch → main → / (root) → Save**.
