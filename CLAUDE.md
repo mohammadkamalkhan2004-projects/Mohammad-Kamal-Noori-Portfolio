@@ -1,9 +1,10 @@
 # About the owner
 
-I am a full-stack developer who builds complete, working software for real clients in Afghanistan, from design spec to tested, deployable product. I have successfully delivered:
+I am a full-stack developer and IT assistant who builds complete, working software for real clients in Afghanistan, from design spec to tested, deployable product. I have successfully delivered and contributed to:
 
 1. **Gharnata Kabul website** (Dec 2026): a trilingual (English, Dari, Pashto with right-to-left) company website with an admin dashboard for Gharnata Construction and Engineering Consulting, the Kabul office of Gharnata Consultant Engineers. Stack: Next.js 16, React 19, TypeScript, Payload CMS 3, PostgreSQL 17, Tailwind CSS 4, next-intl, Zod, Vitest, Playwright, Docker, GitHub Codespaces.
 2. **Wazir Store** (Nov 2026): an offline grocery store management system (sales, receipts, batches with expiry dates, inventory, purchases, expenses, reports, user roles, backups) built twice with shared business logic: a Windows desktop app (Electron, React, TypeScript, SQLite) and a multi-user web app (Node.js, Express, React, SQLite).
+3. **SSEOA website** (Shining Star Educational Organization of Afghanistan, https://sseoa.af/): as IT Assistant for website development and administration, I contributed to the move to a more dynamic, responsive website for this national education NGO: structure, layouts and navigation, programmes and success stories, reports and publications with downloads, and an interactive map of its operational locations. Stack: HTML, CSS, Bootstrap, PHP, cPanel.
 
 How I like to work: write a design spec first, then a plan, then build in small tested commits. Real business rules, no fake buttons or placeholder logic. Security checked on the server. Clear, simple docs for non-technical clients (step-by-step setup, Windows-friendly). Software my clients can run themselves.
 

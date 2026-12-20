@@ -254,6 +254,8 @@ a { color: var(--electric); }
   @keyframes swap { from { opacity: 0.35; } }
 }
 
+.viewer-caption { margin-top: 0.6rem; color: var(--steel); font-size: var(--step--1); }
+
 .case-facts h4 { font-size: var(--step-0); margin-bottom: 0.6rem; }
 .case-facts h4 + * { margin-bottom: 1.6rem; }
 .case-facts ul { margin: 0 0 1.6rem; padding-left: 1.1rem; display: grid; gap: 0.45rem; }

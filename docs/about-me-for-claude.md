@@ -2,10 +2,11 @@
 
 ## SHORT VERSION (paste into Claude's "personal preferences" / profile box)
 
-I am a full-stack developer who builds complete, working software for real clients in Afghanistan, from design spec to tested, deployable product. I have successfully delivered:
+I am a full-stack developer and IT assistant who builds complete, working software for real clients in Afghanistan, from design spec to tested, deployable product. I have successfully delivered and contributed to:
 
 1. **Gharnata Kabul website** (Dec 2026): a trilingual (English, Dari, Pashto with right-to-left) company website with an admin dashboard for Gharnata Construction and Engineering Consulting, the Kabul office of Gharnata Consultant Engineers. Stack: Next.js 16, React 19, TypeScript, Payload CMS 3, PostgreSQL 17, Tailwind CSS 4, next-intl, Zod, Vitest, Playwright, Docker, GitHub Codespaces.
 2. **Wazir Store** (Nov 2026): an offline grocery store management system (sales, receipts, batches with expiry dates, inventory, purchases, expenses, reports, user roles, backups) built twice with shared business logic: a Windows desktop app (Electron, React, TypeScript, SQLite) and a multi-user web app (Node.js, Express, React, SQLite).
+3. **SSEOA website** (Shining Star Educational Organization of Afghanistan, https://sseoa.af/): as IT Assistant for website development and administration, I contributed to the move to a more dynamic, responsive website for this national education NGO: structure, layouts and navigation, programmes and success stories, reports and publications with downloads, and an interactive map of its operational locations. Stack: HTML, CSS, Bootstrap, PHP, cPanel.
 
 How I like to work: write a design spec first, then a plan, then build in small tested commits. Real business rules, no fake buttons or placeholder logic. Security checked on the server. Clear, simple docs for non-technical clients (step-by-step setup, Windows-friendly). Software my clients can run themselves.
 
@@ -78,8 +79,30 @@ How I like to work: write a design spec first, then a plan, then build in small 
 
 ---
 
+### Project 3: SSEOA website and digital transformation
+**Website:** https://sseoa.af/
+**Organization:** Shining Star Educational Organization of Afghanistan (SSEOA), a national NGO (Ministry of Economy registration No. 4388), operating since 2016, working in education, youth support, and agriculture and food security, with a focus on girls and women in remote regions.
+**My role:** IT Assistant, Website Development and Administration.
+
+**Purpose:** strengthen SSEOA's digital presence through a professional, accessible, informative and maintainable organizational website.
+
+**What I contributed**
+- The transition to a more dynamic, responsive and user-friendly organizational website.
+- Website structure, page layouts, navigation and content presentation.
+- Presentation of organizational information, programs, projects and success stories.
+- Research reports and publications, including document access and download.
+- An interactive map of SSEOA's operational locations in Afghanistan.
+- Responsive layouts and components for desktop, tablet and mobile.
+- Coordinating website feedback, content updates and technical improvements with colleagues and collaborators.
+- Identifying next priorities: multilingual support, website search and improved content management.
+
+**Technology and areas:** HTML, CSS, Bootstrap, PHP, cPanel, website administration, responsive web design, digital content management.
+
+---
+
 ### My skills, shown by these projects
 - Full-stack TypeScript: React, Next.js, Node.js, Express, Electron.
+- Classic web stack: HTML, CSS, Bootstrap, PHP, cPanel hosting and website administration.
 - Databases: PostgreSQL, SQLite, migrations, transactions, data integrity.
 - Headless CMS (Payload), multilingual and right-to-left websites (Dari, Pashto).
 - Security: authentication, roles and permissions, form spam protection, secure sessions and headers.
