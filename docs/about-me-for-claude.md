@@ -81,7 +81,7 @@ How I like to work: write a design spec first, then a plan, then build in small 
 
 ### Project 3: SSEOA website and digital transformation
 **Website:** https://sseoa.af/
-**Organization:** Shining Star Educational Organization of Afghanistan (SSEOA), a national NGO (Ministry of Economy registration No. 4388), operating since 2016, working in education, youth support, and agriculture and food security, with a focus on girls and women in remote regions.
+**Organization:** Shining Star Educational Organization of Afghanistan (SSEOA), a national NGO (Ministry of Economy registration No. 4388), operating since 2018, working in education, youth support, and agriculture and food security, with a focus on girls and women in remote regions.
 **My role:** IT Assistant, Website Development and Administration.
 
 **Purpose:** strengthen SSEOA's digital presence through a professional, accessible, informative and maintainable organizational website.
