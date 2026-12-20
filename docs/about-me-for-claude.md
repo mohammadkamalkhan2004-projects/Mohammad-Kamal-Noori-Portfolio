@@ -23,7 +23,7 @@ How I like to work: write a design spec first, then a plan, then build in small 
 ---
 
 ### Project 1: Gharnata Kabul office website
-**Repository:** `mohammadkamalkhan2004-projects/gharnata-kabul-website`
+**Repository:** `mohammadkamalkhan2004-projects/gharnata-kabul-website` (private)
 **Built:** 15–16 December 2026
 **Client:** Gharnata Construction and Engineering Consulting, the Afghanistan (Kabul) office of Gharnata Consultant Engineers (GCE), an engineering firm founded in Doha in 2011 with sister offices abroad.
 
