@@ -100,6 +100,17 @@ How I like to work: write a design spec first, then a plan, then build in small 
 
 ---
 
+### Experience and education (from my CV, December 2026)
+- **IT Assistant**, SSEOA, Kabul, Apr 2026 to present: sole IT staff member for about 35 Head Office staff and about 10 field sites in Badakhshan; network (point-to-point ISP link, MikroTik, TP-Link); ISP transition from AFSAT to Roshan; cPanel hosting and email (SMTP, SPF, DKIM); sseoa.af maintenance; data recovery; IT documentation and monthly reports; supervises an IT intern.
+- **Freelance full-stack developer**, Kabul, Nov 2026 to present: Gharnata Kabul website and Wazir Store.
+- **IT Intern**, SSEOA, Sep to Nov 2025: redesigned the SSEOA website (core pages and 15+ project pages, PHP staff profile pages), created its Instagram and X accounts, Dari/English translation, ICT support.
+- **Finance Officer**, Kara Farhat Consulting Services, Jan 2022 to Jan 2024.
+- **Education:** Bachelor of Computer Science, Salam University, Kabul, July 2025.
+- **Certifications:** Accounting and QuickBooks (Kara Farhat, 2023 to 2024), Diploma in English Language (Kardan University, 2023), Basics of Research Writing (Salam University, 2023), ICDL (2021).
+- **Languages:** Dari and Pashto native, English full professional.
+
+---
+
 ### My skills, shown by these projects
 - Full-stack TypeScript: React, Next.js, Node.js, Express, Electron.
 - Classic web stack: HTML, CSS, Bootstrap, PHP, cPanel hosting and website administration.

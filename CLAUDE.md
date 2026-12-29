@@ -15,4 +15,7 @@ The full background is in `docs/about-me-for-claude.md`.
 My portfolio website: static HTML, CSS and JavaScript, no build step, published with GitHub Pages from the repository root.
 - Keep it dependency-free. Colours and type scale are CSS variables at the top of `assets/style.css`.
 - Screenshots in `assets/img/` are 1600×1000 WebP, taken from the real running apps.
-- When I deliver a new project, add it as a new `<article class="case">` in `index.html` and update the About section in `README.md` and `docs/about-me-for-claude.md`.
+- Page sections, in order: hero, About, Featured projects, How I work, Experience and education, Skills, Contact, footer. Icons are inline SVG symbols in the sprite at the top of `index.html`.
+- When I deliver a new project, copy one `<article class="project">` in `index.html` (add `project-flip` to alternate the image side), and update the About section in `README.md` and `docs/about-me-for-claude.md`.
+- Only use facts from my CV (`Mohammad Kamal Noori CV Dec 2026.pdf`) or that I give you; never invent experience or results.
+- Test at 320, 390, 768, 1024 and 1440 px wide: no horizontal scroll, no console errors, menu, tabs and copy button working.

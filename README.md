@@ -16,10 +16,13 @@ How I like to work: write a design spec first, then a plan, then build in small 
 
 | File | What it is |
 |---|---|
-| `index.html` | The page |
-| `assets/style.css` | Design: navy blue, electric blue and silver grey; Familjen Grotesk and Vazirmatn fonts |
-| `assets/main.js` | Screenshot tabs (keyboard friendly) |
-| `assets/img/` | Screenshots of the real applications |
+| `index.html` | The page: hero, about, projects, process, experience and education, skills, contact |
+| `assets/style.css` | Design tokens and styles: navy blue, electric blue and silver grey; Bricolage Grotesque, Familjen Grotesk and Vazirmatn fonts |
+| `assets/main.js` | Small enhancements: mobile menu, active section, reveals, screenshot tabs, copy email |
+| `assets/img/` | Portrait and screenshots of the real applications (WebP) |
+| `assets/social-card.jpg` | Preview image when the link is shared |
+| `Mohammad Kamal Noori CV Dec 2026.pdf` | My CV, linked from the page |
+| `404.html`, `robots.txt`, `sitemap.xml` | GitHub Pages error page and search engine files |
 | `docs/about-me-for-claude.md` | My full background, written for Claude |
 
 ## Contact

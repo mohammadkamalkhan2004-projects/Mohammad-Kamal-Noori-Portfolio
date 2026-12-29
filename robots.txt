@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammadkamalkhan2004-projects.github.io/Mohammad-Kamal-Noori-Portfolio/sitemap.xml
