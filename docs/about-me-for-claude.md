@@ -2,11 +2,11 @@
 
 ## SHORT VERSION (paste into Claude's "personal preferences" / profile box)
 
-I am a full-stack developer and IT assistant who builds complete, working software for real clients in Afghanistan, from design spec to tested, deployable product. I have successfully delivered and contributed to:
+I am a full-stack developer and IT professional who builds complete, working software for real clients in Afghanistan, from design spec to tested, deployable product. I have successfully delivered and contributed to:
 
 1. **Gharnata Kabul website** (Dec 2026): a trilingual (English, Dari, Pashto with right-to-left) company website with an admin dashboard for Gharnata Construction and Engineering Consulting, the Kabul office of Gharnata Consultant Engineers. Stack: Next.js 16, React 19, TypeScript, Payload CMS 3, PostgreSQL 17, Tailwind CSS 4, next-intl, Zod, Vitest, Playwright, Docker, GitHub Codespaces.
-2. **Wazir Store** (Nov 2026): an offline grocery store management system (sales, receipts, batches with expiry dates, inventory, purchases, expenses, reports, user roles, backups) built twice with shared business logic: a Windows desktop app (Electron, React, TypeScript, SQLite) and a multi-user web app (Node.js, Express, React, SQLite).
-3. **SSEOA website** (Shining Star Educational Organization of Afghanistan, https://sseoa.af/): as IT Assistant for website development and administration, I contributed to the move to a more dynamic, responsive website for this national education NGO: structure, layouts and navigation, programmes and success stories, reports and publications with downloads, and an interactive map of its operational locations. Stack: HTML, CSS, Bootstrap, PHP, cPanel.
+2. **Wazir Store** (Nov 2026): an offline store management system for a wholesale and retail store (sales, receipts, batches with expiry dates, inventory, purchases, expenses, reports, user roles, backups) built twice with shared business logic: a Windows desktop app (Electron, React, TypeScript, SQLite) and a multi-user web app (Node.js, Express, React, SQLite).
+3. **SSEOA website** (Shining Star Educational Organization of Afghanistan, https://sseoa.af/): as IT Professional for website development and administration, I contributed to the move to a more dynamic, responsive website for this national education NGO: structure, layouts and navigation, programmes and success stories, reports and publications with downloads, and an interactive map of its operational locations. Stack: HTML, CSS, Bootstrap, PHP, cPanel.
 
 How I like to work: write a design spec first, then a plan, then build in small tested commits. Real business rules, no fake buttons or placeholder logic. Security checked on the server. Clear, simple docs for non-technical clients (step-by-step setup, Windows-friendly). Software my clients can run themselves.
 
@@ -25,7 +25,7 @@ How I like to work: write a design spec first, then a plan, then build in small 
 ### Project 1: Gharnata Kabul office website
 **Repository:** `mohammadkamalkhan2004-projects/gharnata-kabul-website` (private)
 **Built:** 15–16 December 2026
-**Client:** Gharnata Construction and Engineering Consulting, the Afghanistan (Kabul) office of Gharnata Consultant Engineers (GCE), an engineering firm founded in Doha in 2011 with sister offices abroad.
+**Client:** Gharnata Construction and Engineering Consulting (an international construction and engineering company), the Afghanistan (Kabul) office of Gharnata Consultant Engineers (GCE), an engineering firm founded in Doha in 2011 with sister offices abroad.
 
 **Purpose:** win institutional work (ministries, donors/NGOs, private developers) by showing GCE's international standing together with local capability. Secondary goals: recruit engineers and publish news.
 
@@ -49,10 +49,10 @@ How I like to work: write a design spec first, then a plan, then build in small 
 
 ---
 
-### Project 2: Wazir Store (grocery store management system)
+### Project 2: Wazir Store (store management system for a wholesale and retail store)
 **Repository:** `mohammadkamalkhan2004-projects/wazir`
 **Built:** 23–27 November 2026
-**Client:** Wazir Store, a small grocery shop (about 50 products) run by a shopkeeper with basic computer skills.
+**Client:** Wazir Store, a wholesale and retail store whose staff have basic computer skills.
 
 **Purpose:** run the whole shop offline: selling, product registration, stock, receipts, purchases, expenses, reports and backups. Simple first, without losing features.
 
@@ -82,7 +82,7 @@ How I like to work: write a design spec first, then a plan, then build in small 
 ### Project 3: SSEOA website and digital transformation
 **Website:** https://sseoa.af/
 **Organization:** Shining Star Educational Organization of Afghanistan (SSEOA), a national NGO (Ministry of Economy registration No. 4388), operating since 2018, working in education, youth support, and agriculture and food security, with a focus on girls and women in remote regions.
-**My role:** IT Assistant, Website Development and Administration.
+**My role:** IT Professional, Website Development and Administration.
 
 **Purpose:** strengthen SSEOA's digital presence through a professional, accessible, informative and maintainable organizational website.
 
@@ -101,7 +101,7 @@ How I like to work: write a design spec first, then a plan, then build in small 
 ---
 
 ### Experience and education (from my CV, December 2026)
-- **IT Assistant**, SSEOA, Kabul, Apr 2026 to present: sole IT staff member for about 35 Head Office staff and about 10 field sites in Badakhshan; network (point-to-point ISP link, MikroTik, TP-Link); ISP transition from AFSAT to Roshan; cPanel hosting and email (SMTP, SPF, DKIM); sseoa.af maintenance; data recovery; IT documentation and monthly reports; supervises an IT intern.
+- **IT Professional** (IT Assistant on my CV), SSEOA, Kabul, Apr 2026 to present: sole IT staff member for about 35 Head Office staff and about 10 field sites in Badakhshan; network (point-to-point ISP link, MikroTik, TP-Link); ISP transition from AFSAT to Roshan; cPanel hosting and email (SMTP, SPF, DKIM); sseoa.af maintenance; data recovery; IT documentation and monthly reports; supervises an IT intern.
 - **Freelance full-stack developer**, Kabul, Nov 2026 to present: Gharnata Kabul website and Wazir Store.
 - **IT Intern**, SSEOA, Sep to Nov 2025: redesigned the SSEOA website (core pages and 15+ project pages, PHP staff profile pages), created its Instagram and X accounts, Dari/English translation, ICT support.
 - **Finance Officer**, Kara Farhat Consulting Services, Jan 2022 to Jan 2024.
