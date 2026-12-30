@@ -740,7 +740,8 @@ button { font: inherit; color: inherit; }
 }
 
 .tl-projects { display: grid; gap: 0.75rem; margin-top: 1rem; }
-.tl-projects a {
+.tl-projects a,
+.tl-projects .tlp-card {
   display: grid;
   gap: 0.2rem;
   padding: 1rem 1.15rem 1.1rem;
@@ -753,6 +754,19 @@ button { font: inherit; color: inherit; }
 }
 .tl-projects a:hover { background: var(--electric-100); transform: translateX(2px); }
 .tlp-client { color: var(--electric-600); font-size: var(--fs-xs); font-weight: 600; }
+.tlp-soon .tlp-card { border-left-style: dashed; background: var(--white); }
+.tlp-status { display: inline-flex; align-items: center; gap: 0.5rem; }
+.tlp-status::before {
+  content: "";
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--electric);
+  box-shadow: 0 0 0 4px var(--electric-100);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tlp-status::before { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 7px rgba(26, 92, 255, 0.08); } }
+}
 .tlp-name { font-family: var(--display); font-size: var(--fs-md); font-weight: 600; letter-spacing: -0.01em; }
 .tlp-desc { color: var(--steel-700); font-size: var(--fs-sm); line-height: 1.5; }
 
