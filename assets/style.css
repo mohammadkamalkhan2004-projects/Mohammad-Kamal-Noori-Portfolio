@@ -647,6 +647,15 @@ button { font: inherit; color: inherit; }
   font-size: var(--fs-sm);
 }
 .private .icon { margin-top: 0.18em; color: var(--navy-800); }
+.credit {
+  display: flex; align-items: flex-start; gap: 0.6rem;
+  margin-top: 1.5rem; padding: 0.85rem 1rem;
+  border-left: 3px solid var(--electric); border-radius: var(--r-sm);
+  background: var(--electric-100); color: var(--navy-800); font-size: var(--fs-sm);
+}
+.credit .icon { margin-top: 0.18em; color: var(--electric); flex: none; }
+.credit + .private { margin-top: 0.6rem; }
+.credit-fa { font-family: var(--dari); font-weight: 600; }
 
 /* ---------- Process ---------- */
 .process { background: var(--navy-800); color: var(--on-dark); }
